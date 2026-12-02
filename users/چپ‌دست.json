@@ -1,0 +1,12 @@
+{
+  "username": "چپ‌دست",
+  "displayName": "چپ‌دست",
+  "passwordHash": "8ef877d153205e6a1f7407c8093998a38e1b9caddb7d268dd1cfac1cf72c0ebf",
+  "recoveryHashes": [
+    "5a7f7397657adbfb3bafe559757b8645fd8220e720156be409bec5388d4f6007",
+    "98cd00c3fcbb7c8c6afb38d1aaece7ba3843d39d731f88075a963ddcf2b1405c",
+    "09332b05afd71b2df365a0c01e6ff4837952febb85f85b8354231e735d0b96c5",
+    "3b6123f6bbac34eb27c68723327538cefab87d5e8c33d46bd06af5d2eb7e4a50"
+  ],
+  "createdAt": "2026-12-02T05:14:43.153Z"
+}
